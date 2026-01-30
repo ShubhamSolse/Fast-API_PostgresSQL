@@ -50,7 +50,7 @@ pip install -r requirements.txt
    - Port: `5432`
    - Database: `QuizApplication`
    - Username: `postgres`
-   - Password: `Shubham@5401`
+   - Password: `*********`
 
 ### Database Schema
 
